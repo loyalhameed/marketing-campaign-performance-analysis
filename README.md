@@ -1,19 +1,50 @@
-# Dataset
+# Hi, I'm Shagul Hameed
 
-This folder contains the synthetic marketing campaign
-performance dataset used for this project.
+## Data Analytics Professional | Business Intelligence | Marketing Analytics
 
-## Dataset Information
+I am a digital marketing professional with 10+ years of experience in SEO, performance marketing, website analytics, campaign management and lead generation.
 
-- Records: 120
-- Channels: Google Ads, Meta Ads, LinkedIn Ads
-- Period: January to April 2026
-- Currency: INR
+I am developing my expertise in Data Analytics and Business Intelligence, focusing on transforming business data into actionable insights.
 
-## Purpose
+### Technical Skills
 
-To analyse advertising expenditure, impressions, clicks,
-leads, conversions and revenue.
+- **SQL:** Data querying, filtering, aggregation and joins — developing
+- **Excel:** Data analysis, reporting and PivotTables
+- **Power BI:** Data visualization, dashboards and DAX — learning
+- **Python:** Data analysis and Pandas — learning
+- **Analytics:** KPI analysis, campaign performance, conversion and funnel analysis
+- **Marketing Analytics:** GA4, Google Search Console, Google Ads and Meta Ads
 
-Note: This dataset is simulated for educational purposes.
-It does not contain actual company or client data.
+### Featured Projects
+
+1. Marketing Campaign Performance Analysis
+2. SEO and Website Performance Analytics
+3. Lead Conversion and Funnel Analysis
+4. EdTech Student Enrolment Analytics
+5. Predictive Lead Conversion Analysis
+6. AssetGuard AI – Predictive Maintenance
+
+Project repositories will include business problems, datasets, analysis, visualizations, findings and recommendations.
+
+### Professional Background
+
+Digital Marketing Analyst | SEO | Performance Marketing | Website Administration
+
+Experience in:
+- Digital marketing campaign management
+- Search engine optimization
+- Paid advertising and lead generation
+- Website analytics and performance reporting
+- Campaign optimization and business insights
+
+### Current Learning Focus
+
+SQL | Python | Power BI | Statistics | Business Intelligence | Predictive Analytics
+
+### Connect With Me
+
+LinkedIn: [Add your LinkedIn profile]
+
+Email: [Add your professional email]
+
+GitHub: [Add your GitHub profile]
