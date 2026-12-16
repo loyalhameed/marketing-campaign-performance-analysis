@@ -43,8 +43,8 @@ SQL | Python | Power BI | Statistics | Business Intelligence | Predictive Analyt
 
 ### Connect With Me
 
-LinkedIn: [Add your LinkedIn profile]
+LinkedIn: www.linkedin.com/loyalhameed
 
-Email: [Add your professional email]
+Email: loyalhameed@gmail.com
 
-GitHub: [Add your GitHub profile]
+GitHub: www.github.com/loyalhameed
